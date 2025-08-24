@@ -26,6 +26,7 @@
 import { reactive, ref } from 'vue';
 import Contact from './components/Contact.vue';
 import AddContact from './components/AddContact.vue';
+import LuckyNumber from './components/LuckyNumber.vue';
 
 const ownerName = ref('Tarun');
 
